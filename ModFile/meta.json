@@ -1,6 +1,6 @@
 {
   "name": "WinCounters",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "author": "ebe1.kenobi",
   "description": "Show the win counter for each player in the result match screen, reset only when game restart, and can select a player name from file playernName.json with left trigger, and add stat kill/death/self/kill by who and from what",
   "dll": "TFModFortRiseWinCounters.dll",
@@ -13,5 +13,10 @@
       "name": "Archer",
       "version": "1.1.0"
     }
-  ]
+  ],
+  "update": {
+    "gamebanana": {
+      "id": 713337
+    }
+  }
 }
